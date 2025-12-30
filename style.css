@@ -1,0 +1,16 @@
+.header{
+    width: 100%;
+    height: 50vh;
+    background:linear-gradient(rgb(0, 225, 255),rgb(108, 117, 154));
+}
+.infoSection{
+    height: 6vh;
+    border: 2px solid white;
+}
+.logoName{
+    height: 25vh;
+}
+.navs{
+    height: 10vh;
+    background-color: rgba(0, 70, 110, 0.986);
+}
